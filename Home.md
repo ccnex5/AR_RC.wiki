@@ -52,7 +52,7 @@ Forest Quest is an attempt at exploring games as an important medium for taxonom
 <p><a href="https://drive.google.com/open?id=1owPFvJLAVjhpPs_7SvYdEYxx1cxcMSTY">Interviews</a></p>
 <p><a href="https://drive.google.com/open?id=1tCsgPBlHje5oIL-uhiIAw5RVV6g9EZGh">Research Presentation</a></p>
 <p><a href="https://drive.google.com/open?id=1a2Tc9OTa3Ldr0XXoq21rHje4TTlY17ap">Video Pitch</a></p>
-<p><a href="https://drive.google.com/open?id=1nT01bPRMJcptYM9DkgR28h3TrhTgXUoE">Persona Template</a></p>
+<p><a href="https://drive.google.com/open?id=1nT01bPRMJcptYM9DkgR28h3TrhTgXUoE">Persona</a></p>
 <p><a href="https://drive.google.com/open?id=1odviRTcoZLwh_nMpBF4yFgJVh7wc6kp5">Draft of Final Presentation</a></p>
 <p><a href="https://drive.google.com/open?id=1w7wHhz0lZVbvgw9pdWD6U62USr5cVmCu">Prototype 0</a></p>
 
